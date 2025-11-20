@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Tarjeta - Gabriel Campoverde</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="portfolio.css" />
+</head>
+
+<body>
+    <main class="page">
+        <section class="card">
+            <header class="card-header">
+                <div class="avatar-wrapper">
+                    <img src="./img/gabriel.jpg" alt="Foto de Gabriel Campoverde" class="avatar" />
+                </div>
+                <h1 class="name">Gabriel Campoverde</h1>
+                <p class="subtitle">Desarrollador Chevere • Entusiasta de la tecnología • Aprendiz constante</p>
+            </header>
+
+            <section class="card-body">
+                <p>
+                    Soy un apasionado por el desarrollo de software y las arquitecturas modernas, siempre buscando
+                    maneras más limpias y profesionales de construir sistemas.
+                </p>
+                <p>
+                    Me gusta aprender nuevas tecnologías, mejorar el código que escribo y compartir conocimiento
+                    con otras personas.
+                </p>
+                <p>
+                    Disfruto trabajar en proyectos donde pueda combinar lógica, diseño y buenas prácticas.
+                </p>
+
+                <h2 class="section-title">Habilidades & Pasatiempos</h2>
+                <ul class="list">
+                    <li>Desarrollo web (Angular, NestJS)</li>
+                    <li>Diseño de APIs y microservicios</li>
+                    <li>Base de datos y modelado de datos</li>
+                    <li>Aprender cosas nuevas todos los días</li>
+                </ul>
+
+                <a class="btn-link" href="https://github.com/MatoxEdriel" target="_blank" rel="noopener noreferrer">
+                    Ver mi GitHub
+                </a>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Gabriel Campoverde · Inspirado en un estilo minimalista tipo Apple</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
